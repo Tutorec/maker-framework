@@ -1,0 +1,34 @@
+Execute complex multi-step tasks using the MAKER framework with local model voting consensus.
+
+MAKER (Maximal Agentic decomposition, first-to-ahead-by-K Error correction, and Red-flagging) enables reliable execution of complex coding tasks by:
+1. Breaking tasks into atomic micro-steps (Maximal Agentic Decomposition)
+2. Using consensus voting with a local model for each step (first-to-ahead-by-k)
+3. Filtering invalid responses via red-flagging (length and format checks)
+
+When to use the MAKER tool:
+- Complex multi-step coding tasks (refactoring, feature implementation, migrations)
+- Tasks requiring high reliability across many file edits
+- Long-running tasks where error accumulation is a concern
+- When you want to leverage a local model for cost-effective execution
+
+When NOT to use the MAKER tool:
+- Simple single-file edits (use Edit tool directly)
+- Quick searches or reads (use Grep, Glob, Read directly)
+- Tasks requiring real-time interaction or feedback
+- Exploratory tasks where the steps aren't clear yet
+
+Workflow:
+1. DECOMPOSITION: Task is broken into atomic steps with context files identified
+2. APPROVAL: User reviews and approves the decomposition before execution
+3. EXECUTION: Each step runs via local model with voting consensus
+4. REVIEW: Results are reviewed and summarized
+
+Cost Structure:
+- Decomposition: 1 cloud API call
+- Execution: Free (local model via Ollama)
+- Review: 1 cloud API call
+
+Example usage:
+- "Refactor all API endpoints to use the new authentication middleware"
+- "Migrate the codebase from JavaScript to TypeScript"
+- "Add comprehensive error handling to all database operations"

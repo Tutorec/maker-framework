@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(bun run typecheck:*)",
+      "Bash(powershell.exe -Command \"cd ''E:\\\\Projects\\\\maker-framework\\\\opencode-1.1.1''; bun run typecheck\")",
+      "Bash(powershell.exe -Command \"& { $env:PATH = $env:PATH + '';'' + $env:USERPROFILE + ''\\\\.bun\\\\bin''; cd ''E:\\\\Projects\\\\maker-framework\\\\opencode-1.1.1''; bun run typecheck }\")"
+    ]
+  }
+}
